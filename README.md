@@ -8,7 +8,7 @@ Ao clicar em Alterar conteúdo:
 
 Ao clicar em Restaurar:
 - Restaurar título, mensagem e cor originais.
-- Zerar o contador.
+
 
 Desafio extra: ao chegar a 5 cliques, exibir "Desafio concluído!" na mensagem.
 
