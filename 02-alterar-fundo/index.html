@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desafio JavaScript</title>
+
+    <!-- Conecta o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="card">
+
+        <!-- Título manipulado pelo JavaScript -->
+        <h1 id="titulo">Alterar Fundo </h1>
+
+        <!-- Mensagem inicial -->
+        <p id="mensagem">Clique no botão para mudar a cor da página.</p>
+
+        <!-- Botão que altera o conteúdo e os estilos -->
+        <button onclick="alterarFundo()" id="alterar">
+            Alerar Fundo
+        </button>
+
+        <!-- Botão que restaura os valores originais -->
+        <button onclick="restaurarFundo()" id="restaurar">
+            Restaurar Fundo
+        </button>
+
+    </main>
+
+</body>
+
+</html>
