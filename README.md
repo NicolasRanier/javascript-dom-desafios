@@ -4,7 +4,7 @@ Projeto desenvolvido durante meus estudos de JavaScript no DevClub, com o objeti
 
 ## 🎯 Objetivo
 
-Resolver desafios práticos de forma independente, aplicando os conhecimentos adquiridos durante as aulas, identificando erros e buscando soluções sem receber o código pronto.
+Resolver desafios práticos, aplicando os conhecimentos adquiridos durante as aulas, identificando erros, buscando soluções e desenvolvendo minha autonomia na programação.
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -19,28 +19,70 @@ Resolver desafios práticos de forma independente, aplicando os conhecimentos ad
 - Eventos de clique com `onclick`;
 - Exibição de alertas com `alert()`;
 - Seleção de elementos com `querySelector()`;
-- Manipulação de conteúdo com `textContent`;
+- Seleção de tags, IDs e classes;
+- Manipulação de conteúdo com `textContent` e `innerHTML`;
 - Alteração de cores com `style.color`;
 - Alteração do tamanho da fonte com `style.fontSize`;
+- Alteração do fundo com `style.background`;
+- Alteração de bordas com `style.borderColor`;
+- Controle de visibilidade com `style.visibility`;
+- Utilização de `hidden` e `visible`;
+- Estruturas condicionais `if` e `else`;
+- Operador de comparação estrita `===`;
 - Restauração dos estilos originais do CSS.
 
 ## ✅ Desafios concluídos
 
-- [x] Exibir um alerta ao clicar em um botão (exercício inicial).
-- [x] Alterar dinamicamente o conteúdo do título.
-- [x] Alterar a cor do título.
-- [x] Alterar o tamanho da fonte.
-- [x] Restaurar o conteúdo e os estilos originais.
+### 01 — Alterar conteúdo
 
-## 🌐 Acesse o projeto
+- Alterar dinamicamente o conteúdo do título;
+- Alterar a cor e o tamanho da fonte;
+- Restaurar o conteúdo e os estilos originais.
 
-[Visualizar projeto](https://nicolasranier.github.io/javascript-dom-desafios/)
+### 02 — Alterar fundo
+
+- Alterar a cor de fundo da página;
+- Modificar o conteúdo do título;
+- Restaurar os estilos originais.
+
+### 03 — Esconder e mostrar texto
+
+- Controlar a visibilidade de um elemento;
+- Esconder e mostrar um texto através de botões;
+- Preservar o espaço ocupado pelo elemento.
+
+### 04 — Modo claro e escuro
+
+- Alternar entre dois temas utilizando um único botão;
+- Alterar fundo, título, textos e borda;
+- Modificar dinamicamente o texto do botão;
+- Utilizar estruturas condicionais `if` e `else`;
+- Restaurar as configurações originais.
+
+## 📂 Estrutura do projeto
+
+- 01-alterar-conteudo/
+- 02-alterar-fundo/
+- 03-esconder-texto/
+- 04-modo-claro-e-escuro/
+
+Cada desafio possui seus próprios arquivos HTML, CSS e JavaScript.
+
+## 🌐 Acesse os desafios
+
+- [Desafio 01 — Alterar conteúdo](https://nicolasranier.github.io/javascript-dom-desafios/01-alterar-conteudo/)
+- [Desafio 02 — Alterar fundo](https://nicolasranier.github.io/javascript-dom-desafios/02-alterar-fundo/)
+- [Desafio 03 — Esconder e mostrar texto](https://nicolasranier.github.io/javascript-dom-desafios/03-esconder-texto/)
+- [Desafio 04 — Modo claro e escuro](https://nicolasranier.github.io/javascript-dom-desafios/04-modo-claro-e-escuro/)
 
 ## 📈 Status do projeto
 
 🚧 Em desenvolvimento.
 
-Novos desafios serão adicionados progressivamente nesta mesma página, conforme avanço nos estudos de JavaScript.
+- Desafios concluídos: 04
+- Dificuldade: iniciante, com evolução progressiva.
+
+Novos desafios serão adicionados ao repositório conforme avanço nos estudos de JavaScript.
 
 Cada desafio representa uma oportunidade de praticar, cometer erros, entender a lógica e desenvolver minha autonomia como desenvolvedor.
 
