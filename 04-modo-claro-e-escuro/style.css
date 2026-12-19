@@ -1,0 +1,57 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Configuração inicial da página */
+body {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+/* Container principal */
+.card {
+    width: 90%;
+    max-width: 450px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid #94a3b8;
+}
+
+/* Título */
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Mensagem */
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Botão */
+button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #1d4ed8;
+}
