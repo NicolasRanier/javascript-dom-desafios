@@ -1,10 +1,8 @@
-# 🚀 JavaScript — Desafios DOM
+# 🚀 JavaScript DOM — Desafios Práticos
 
-Projeto desenvolvido durante meus estudos de JavaScript no DevClub, com o objetivo de praticar a manipulação do DOM e desenvolver meu raciocínio lógico.
+Repositório criado para documentar minha evolução no JavaScript, com foco na manipulação do DOM (Document Object Model) através de desafios práticos e progressivos.
 
-## 🎯 Objetivo
-
-Resolver desafios práticos, aplicando os conhecimentos adquiridos durante as aulas, identificando erros, buscando soluções e desenvolvendo minha autonomia na programação.
+Cada desafio possui sua própria estrutura HTML, CSS e JavaScript, permitindo praticar diferentes conceitos de forma independente.
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -12,89 +10,45 @@ Resolver desafios práticos, aplicando os conhecimentos adquiridos durante as au
 - CSS3
 - JavaScript
 - Git e GitHub
+- GitHub Pages
 
-## 📚 Conhecimentos praticados
+## 📚 Desafios desenvolvidos
 
-- Criação de funções;
-- Eventos de clique com `onclick`;
-- Exibição de alertas com `alert()`;
-- Seleção de elementos com `querySelector()`;
-- Seleção de tags, IDs e classes;
-- Manipulação de conteúdo com `textContent` e `innerHTML`;
-- Alteração de cores com `style.color`;
-- Alteração do tamanho da fonte com `style.fontSize`;
-- Alteração do fundo com `style.background`;
-- Alteração de bordas com `style.borderColor`;
-- Controle de visibilidade com `style.visibility`;
-- Utilização de `hidden` e `visible`;
-- Estruturas condicionais `if` e `else`;
-- Operador de comparação estrita `===`;
-- Restauração dos estilos originais do CSS.
+| Desafio | Descrição | Demonstração |
+|---|---|---|
+| 01 — Alterar conteúdo | Alteração de texto, cor e tamanho da fonte. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/01-alterar-conteudo/) |
+| 02 — Alterar fundo | Alteração da cor de fundo da página. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/02-alterar-fundo/) |
+| 03 — Esconder texto | Controle da visibilidade de elementos. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/03-esconder-texto/) |
+| 04 — Modo claro e escuro | Alternância entre temas utilizando condições. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/04-modo-claro-e-escuro/) |
+| 05 — Contador interativo | Incremento, decremento e reinicialização de valores. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/05-contador-interativo/) |
+| 06 — Contador com limite | Controle de valores e mensagens de alerta. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/06-contador-com-limite/) |
+| 07 — Validação de senha | Validação didática de informações digitadas pelo usuário. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/07-valida%C3%A7%C3%A3o-de-senha/) |
+| 08 — Lista de tarefas | Criação e exclusão dinâmica de tarefas. | [Acessar](https://nicolasranier.github.io/javascript-dom-desafios/08-lista-de-tarefas/) |
 
-## ✅ Desafios concluídos
+## 🧠 Conhecimentos adquiridos
 
-### 01 — Alterar conteúdo
+- Seleção de elementos com `querySelector()`.
+- Manipulação de conteúdo com `innerHTML` e `textContent`.
+- Alteração de estilos com `.style`.
+- Captura de informações com `.value`.
+- Declaração de variáveis com `const` e `let`.
+- Operadores aritméticos e de comparação.
+- Estruturas condicionais `if` e `else`.
+- Funções e eventos de clique.
+- Criação dinâmica de elementos com `createElement()`.
+- Inserção de elementos com `appendChild()`.
+- Remoção de elementos com `remove()`.
+- Validação de campos e mensagens de alerta.
 
-- Alterar dinamicamente o conteúdo do título;
-- Alterar a cor e o tamanho da fonte;
-- Restaurar o conteúdo e os estilos originais.
+## 📈 Progresso
 
-### 02 — Alterar fundo
+- [x] Desafio 01 — Alterar conteúdo
+- [x] Desafio 02 — Alterar fundo
+- [x] Desafio 03 — Esconder texto
+- [x] Desafio 04 — Modo claro e escuro
+- [x] Desafio 05 — Contador interativo
+- [x] Desafio 06 — Contador com limite
+- [x] Desafio 07 — Validação de senha
+- [x] Desafio 08 — Lista de tarefas
 
-- Alterar a cor de fundo da página;
-- Modificar o conteúdo do título;
-- Restaurar os estilos originais.
-
-### 03 — Esconder e mostrar texto
-
-- Controlar a visibilidade de um elemento;
-- Esconder e mostrar um texto através de botões;
-- Preservar o espaço ocupado pelo elemento.
-
-### 04 — Modo claro e escuro
-
-- Alternar entre dois temas utilizando um único botão;
-- Alterar fundo, título, textos e borda;
-- Modificar dinamicamente o texto do botão;
-- Utilizar estruturas condicionais `if` e `else`;
-- Restaurar as configurações originais.
-
-## 📂 Estrutura do projeto
-
-- 01-alterar-conteudo/
-- 02-alterar-fundo/
-- 03-esconder-texto/
-- 04-modo-claro-e-escuro/
-
-Cada desafio possui seus próprios arquivos HTML, CSS e JavaScript.
-
-## 🌐 Acesse os desafios
-
-- [Desafio 01 — Alterar conteúdo](https://nicolasranier.github.io/javascript-dom-desafios/01-alterar-conteudo/)
-- [Desafio 02 — Alterar fundo](https://nicolasranier.github.io/javascript-dom-desafios/02-alterar-fundo/)
-- [Desafio 03 — Esconder e mostrar texto](https://nicolasranier.github.io/javascript-dom-desafios/03-esconder-texto/)
-- [Desafio 04 — Modo claro e escuro](https://nicolasranier.github.io/javascript-dom-desafios/04-modo-claro-e-escuro/)
-
-## 📈 Status do projeto
-
-🚧 Em desenvolvimento.
-
-- Desafios concluídos: 04
-- Dificuldade: iniciante, com evolução progressiva.
-
-Novos desafios serão adicionados ao repositório conforme avanço nos estudos de JavaScript.
-
-Cada desafio representa uma oportunidade de praticar, cometer erros, entender a lógica e desenvolver minha autonomia como desenvolvedor.
-
-## 👨‍💻 Autor
-
-**Nicolas Ranier**
-
-Desenvolvedor Front-End em formação.
-
-- [GitHub](https://github.com/NicolasRanier)
-- [LinkedIn](https://www.linkedin.com/in/nicolasranierdev/)
-
----
-
-💻 Aprendendo, praticando e evoluindo a cada desafio.
+**8 de
