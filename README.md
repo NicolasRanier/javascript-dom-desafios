@@ -51,4 +51,23 @@ Cada desafio possui sua própria estrutura HTML, CSS e JavaScript, permitindo pr
 - [x] Desafio 07 — Validação de senha
 - [x] Desafio 08 — Lista de tarefas
 
-**8 de
+**8 de 8 desafios concluídos — 100% 🎉**
+
+## 🎯 Objetivo
+
+Fortalecer minha base em JavaScript, desenvolver o raciocínio lógico e conquistar cada vez mais autonomia na construção de interfaces interativas e aplicações web.
+
+Este repositório representa mais uma etapa da minha jornada como desenvolvedor Front-End.
+
+## 👨‍💻 Autor
+
+**Nicolas Ranier**
+
+Desenvolvedor Front-End | HTML | CSS | JavaScript
+
+- [GitHub](https://github.com/NicolasRanier)
+- [LinkedIn](https://www.linkedin.com/in/nicolasranierdev/)
+
+---
+
+Desenvolvido com dedicação, prática e aprendizado contínuo. 🚀
